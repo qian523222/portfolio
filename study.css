@@ -1,0 +1,97 @@
+body{height:1770vh}
+#portrait,#history{inset:50% auto auto 70%;width:min(52vw,82vh);height:auto;aspect-ratio:1;transform:translate(-50%,-50%);overflow:visible}
+#portrait svg,#history svg{width:100%;height:100%;overflow:visible}
+#portrait g,#portrait image,#history g{transition:opacity .45s,transform .7s cubic-bezier(.2,.8,.25,1)}
+#portrait .figure{transform-origin:300px 300px}
+#portrait .isolate{transform-origin:175px 262px}
+#portrait .relief{transform-origin:350px 370px}
+#portrait g{opacity:0}
+#portrait[data-step="0"] .figure,#portrait[data-step="0"] .spots,#portrait[data-step="1"] .isolate,#portrait[data-step="2"] .isolate,#portrait[data-step="2"] .anatomy,#portrait[data-step="3"] .relief{opacity:1}
+#portrait[data-step="1"] .figure{opacity:.13;transform:translate(152px,-92px) scale(.63)}
+.isolate{transform:translate(-68px,0) scale(.31)}
+#portrait[data-step="1"] .isolate{transform:translate(88px,29px) scale(1.47)}
+#portrait[data-step="2"] .isolate{transform:translate(88px,29px)}
+#portrait[data-step="1"] .relief,#portrait[data-step="2"] .relief{transform:translate(-42px,8px) scale(.8)}
+svg text{font:italic 20px Georgia;fill:#483729}
+svg .cap{font:12px Arial;letter-spacing:2px;fill:#845431}
+.lead{stroke:#ad7848;stroke-width:1.2;fill:none;paint-order:stroke}
+.pin{fill:#fff6de;stroke:#9b582d;stroke-width:2}
+#history g{opacity:0}#history[data-step="0"] .early,#history[data-step="1"] .found,#history[data-step="2"] .museum{opacity:1}
+#history .found{transform:scale(.88);transform-origin:center}
+#history[data-step="1"] .found{transform:scale(1)}
+#history .year{font:112px Georgia;letter-spacing:-7px;fill:#ded6c6}
+article h1{overflow-wrap:normal}
+#steps{display:flex;gap:12px;max-width:330px;margin-top:22px}
+#steps button{border-top:1px solid #baaf9b;flex:1;font-size:12px;text-align:left}
+#steps .active{border-top:2px solid #8e542f;text-decoration:none}
+#portrait .spots circle{fill:none;stroke:#af7539;stroke-width:1.5}
+#portrait .spots rect{fill:#faf7ed;stroke:#a67c50}
+dialog a{color:#855332}
+@media(max-aspect-ratio:1/1){#portrait,#history{width:min(90vw,48vh);left:50%;top:65%}#steps{margin-top:9px}#steps button{padding:5px 0}article p{line-height:1.33}svg text{font-size:23px}#line{max-width:315px}}
+body{height:1380vh}
+#stage.center{width:min(69vw,80vh);top:50%;left:50%}
+#axes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+#axes path{stroke:#ad7848;stroke-width:1.2;fill:none;stroke-dasharray:1;stroke-dashoffset:var(--offset)}
+#axes .axis{stroke-dasharray:6 6;stroke-dashoffset:0}
+#axes text{font:13px Arial;letter-spacing:3px;fill:#815433}
+#stage.center #parts span{left:calc(50% + min(27vw,34vh));font-size:clamp(16px,1.5vw,25px)}
+#stage.center #parts span:before{width:3.5vw}
+article.structure{left:4%;width:24%}
+article.structure h1{font-size:min(3.55vw,6vh);line-height:1.04}
+article.structure p{max-width:15em;font-size:16px}
+#gallery{inset:0;perspective:1350px;pointer-events:none}
+#gallery small{position:absolute;top:11.2%;width:100%;left:0}
+#gallery button{width:min(55vw,85vh);height:66vh;top:49%;aspect-ratio:auto;background-color:transparent;background-size:cover;background-position:center;box-shadow:none;pointer-events:auto;padding:0}
+#gallery button span{top:103%;font:italic 24px Georgia;white-space:nowrap}
+#gallery button:hover{filter:brightness(1.06)}
+#gallery button:focus-visible{outline:2px solid #99502b}
+dialog.detail{width:100vw;height:100dvh;max-height:none;max-width:none;padding:4vh 5vw;background:#f8f6f0;text-align:center}
+dialog.detail h2{margin:0 auto 2vh;font:italic 4vh Georgia}
+dialog.detail img{display:block;width:100%;height:70vh;object-fit:contain}
+dialog.detail p{margin:2vh auto;font-size:17px}
+dialog.detail button{position:absolute;right:5%;top:3%}
+body:has(dialog[open]){overflow:hidden}
+#compare{inset:14% 5% 12% 41%;align-items:center}
+#plate{width:min(100%,93vh);height:52vh;margin:0 auto;overflow:hidden}
+#plate img,#plate canvas{width:100%;height:100%;object-fit:cover;display:block}
+#plate:after{content:'';position:absolute;top:0;bottom:0;left:var(--split,50%);border-left:2px solid #fff;box-shadow:0 0 5px #0007}
+#compare input,#compare label,#options{width:min(100%,93vh)}
+#compare input{margin:14px auto;cursor:ew-resize}
+#options{justify-content:center;gap:clamp(10px,2vw,34px);margin:2vh auto 0}
+#options button{border:0;font:17px Georgia}
+article.surface{width:32%;left:5%}
+article.surface h1{font-size:5vw}
+#reading{font-size:16px}
+@media(max-aspect-ratio:1/1){
+#stage.center{width:min(81vw,62vh)}
+#stage.center.exploded{width:min(70vw,51vh);left:41%;top:60%}
+#stage.center #parts span{left:calc(50% + 33vw);font:italic 14px Georgia}
+article.structure,article.surface{left:6%;width:88%;top:12%}
+article.structure h1,article.surface h1{font-size:7vw}
+article.structure p{max-width:100%;font-size:14px}
+#gallery button{width:79vw;height:60vh}
+#gallery button span{font-size:19px}
+#gallery small{top:14%;font-size:9px}
+#compare{inset:39% 6% 11%}
+#plate{height:30vh;flex-shrink:0}
+#options{margin:5px auto;gap:12px}
+#options button{font-size:14px}
+#reading{font-size:13px}
+dialog.detail img{height:56vh}
+dialog.detail h2{text-align:left}
+}
+#gallery button{width:min(43vw,65vh,610px);height:min(47vh,39vw,460px);background-size:cover}
+#gallery button span{top:105%;font-size:21px}
+dialog.detail img{height:56vh;max-width:740px;margin:6vh auto 0}
+#plate:after{display:none}
+#plate{max-width:660px}
+#plate svg{width:100%;height:100%;overflow:hidden}
+#compare input,#compare label{max-width:590px}
+@media(max-aspect-ratio:1/1){#gallery button{width:70vw;height:min(46vh,65vw)}}
+#gallery .galleryHeading{position:absolute;top:17%;left:0;width:100%;transform:translateY(-50%);text-align:center}
+#gallery .galleryHeading small{position:static;display:block;font:normal clamp(11px,1.3vh,14px) Arial;letter-spacing:.2em;text-transform:uppercase}
+#galleryTitle{font:normal min(5.5vw,7.8vh)/1.04 Georgia,serif;letter-spacing:-.05em;margin:.8vh 0 0}
+#gallery .galleryHint{position:absolute;top:85%;width:100%;text-align:center;color:#685949;font:italic clamp(14px,1.8vh,19px) Georgia,serif}
+@media(max-aspect-ratio:1/1){#galleryTitle{font-size:min(10vw,6.6vh)}#gallery .galleryHeading{top:18%}}
+@media(max-height:570px){#gallery .galleryHint{display:none}#galleryTitle{font-size:6.5vh}}
+@media(max-width:540px){header nav{gap:2.2vw;font-size:11px}header #brand{font-size:16px}}

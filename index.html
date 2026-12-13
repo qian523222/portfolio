@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qian Yang — Selected Work</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#21231f;background:#f6f5ee;font:15px Arial,sans-serif;--red:#ae381d}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}button:hover,a:hover{color:var(--red)}button:focus-visible,a:focus-visible{outline:2px solid #b34122;outline-offset:5px}
+header,footer,.row,.switch,nav,.control,.info{display:flex;align-items:center;justify-content:space-between}header,footer{margin:0 4vw;height:10svh;min-height:54px;position:relative;z-index:5}header{border-bottom:1px solid #bbbcb3}nav,.control,.switch{gap:2vw}header a{font:bold 23px Georgia;letter-spacing:-1.6px}header a i{color:var(--red)}small,.switch button,.year,.info,.tag{font:11px 'Courier New',monospace;text-transform:uppercase;letter-spacing:.1em}.year:before{content:'●';color:var(--red);margin-right:9px}.switch{justify-content:start;gap:21px}.switch button{padding:9px 0}.switch [aria-pressed=true]{border-bottom:1px solid}.switch [aria-pressed=true]:before{content:'● ';color:var(--red)}
+main{position:relative;height:79svh;min-height:420px;overflow:hidden}#gallery{height:100%;isolation:isolate;background:radial-gradient(ellipse at 61% 65%,#e6e3d6 0%,transparent 52%);touch-action:pan-y}
+.title{position:absolute;left:4%;top:12%;z-index:1;pointer-events:none}
+h1{font:1000 min(16.7vw,23vh)/.8 Arial,sans-serif;letter-spacing:-.094em;margin:0 0 3.8vh -.056em;transform:scaleX(.82);transform-origin:left;color:#1c211d}
+h1 i{font:italic 400 .4em Georgia;color:var(--red);vertical-align:top;letter-spacing:-.08em}
+.title p{font:normal clamp(19px,2.1vw,36px)/1.07 Georgia;letter-spacing:-.045em;margin:0}
+.title small{display:block;margin-top:1.75vh}
+#runway{position:absolute;inset:0;perspective:105vw;perspective-origin:92% 43%;pointer-events:none}
+.object{position:absolute;width:min(42vw,60vh);aspect-ratio:1;left:57%;top:44%;translate:-50% -50%;transition:transform .85s cubic-bezier(.2,.72,.23,1),opacity .5s;pointer-events:auto}
+.object:after{content:'';position:absolute;left:18%;right:18%;height:4%;bottom:-2%;border-radius:100%;background:#34260d36;filter:blur(11px)}
+.art{height:100%;width:100%;display:block;object-fit:contain;transition:scale .45s}
+.object:hover .art{scale:1.035}
+.object img{filter:drop-shadow(0 13px 10px #50422b14)}
+#caption{position:absolute;left:45%;bottom:3.5%;display:flex;gap:17px;align-items:center;z-index:4}
+#num{color:var(--red);font:italic clamp(25px,3vw,54px) Georgia}
+#name{font:clamp(22px,2.25vw,40px)/1.15 Georgia;letter-spacing:-.04em;text-align:left}
+.tag{display:block;margin-top:6px;color:#625b4d;font-size:10px}
+#choose{position:absolute;top:3%;right:4%;z-index:4}
+footer{border-top:1px solid #bbbcb3;height:11svh}
+.control button,.close{width:44px;height:44px;border:1px solid #77796f;border-radius:50%;font-size:21px}
+.control button:hover,.close:hover{background:#242823;color:white}
+#position{width:110px;display:flex;gap:5px}
+#position button{flex:1;padding:13px 0}
+#position button:after{content:'';height:2px;background:#c9c7bc;display:block}
+#position button.on:after{background:var(--red)}
+#list{padding:6vh 4vw 0}#list h2,dialog h2{font:normal clamp(40px,6vw,90px)/1 Georgia;letter-spacing:-.06em;margin:0 0 4vh}
+.row{width:100%;height:16vh;min-height:78px;border-top:1px solid #ccc9bd;gap:3vw;text-align:left}
+.row .art{width:10vw;height:80%}.row strong{flex:1;font:normal min(3vw,5vh) Georgia;letter-spacing:-.04em}.row span{font-size:24px}
+[hidden]{display:none!important}
+dialog{background:#f8f7f1;color:inherit;border:0;padding:clamp(26px,5vw,85px);width:min(90vw,760px);max-height:88svh}
+dialog::backdrop{background:#22251ed1}
+dialog h2{font-size:clamp(38px,5vw,64px);margin-top:33px}dialog p{font:20px/1.48 Georgia;color:#41473c}.close{position:absolute;right:16px;top:16px}dialog a{display:inline-block;border-bottom:1px solid;padding:6px 0;margin-top:12px}
+@media(max-aspect-ratio:1/1){.year{display:none}.title{top:8%;left:5%}h1{font-size:min(19.2vw,14vh);margin-bottom:1.7vh;white-space:nowrap;transform:scaleX(.84)}h1 br{display:none}.title p{font-size:20px}.title p br{display:none}.title small{display:none}.object{left:43%;top:57%;width:min(60vw,36vh)}#runway{perspective-origin:95% 58%}#caption{left:6%;bottom:4%}#choose{top:0}.row strong{font-size:5vw}.row small{display:none}.row .art{width:16vw}.control{gap:10px}#position{width:66px}.info{font-size:9px}nav{gap:18px}#list{padding-top:12vh}header,footer{margin:0 5%}}
+@media(max-width:540px){.title{top:10%}.title p{font-size:17px}header{font-size:13px}#caption{gap:12px}.tag{letter-spacing:.045em;font-size:9px}.info{max-width:36%}.control button{width:38px;height:38px}}
+@media(max-height:550px){main{min-height:340px}.title small{display:none}.object{width:min(35vw,48vh)}#caption{bottom:1%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.art:has(path) g{transform:translate(25px,60px) scale(.8) rotate(-16deg);transform-origin:250px 250px}.art:has(path) g{transform:translate(-20px,0) scale(.77) rotate(-16deg)}@media(max-aspect-ratio:1/1){h1{font-size:min(18vw,14vh)}} dialog .mail{overflow-wrap:anywhere;font-size:clamp(15px,2.1vw,22px);color:inherit}dialog .mail:hover,nav button:last-child:hover{color:var(--red)}.reach{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline}@media(max-width:540px){header nav{gap:clamp(7px,2.6vw,14px);font-size:clamp(11px,3.2vw,14px)}header a{font-size:20px}} .award{font:15px/1.45 Arial,sans-serif;color:#55594f} </style>
+<header><a href="./" aria-label="Qian Yang home">QY<i>.</i></a><span class="year">Dublin, Ireland</span><nav><button onclick="view(false)">Work</button><button onclick="profile()">About</button><button onclick="experience()">Experience</button><button onclick="showContact()">Contact ↗</button></nav></header>
+<main>
+<div class="switch" id="choose"><button aria-pressed="true" onclick="view(false)">Gallery</button><button aria-pressed="false" onclick="view(true)">Index</button></div>
+<section id="gallery" aria-label="Selected work">
+<div class="title"><h1>QIAN <br>YANG<i>.</i></h1><p>Digital Designer <br>&amp; Visual Storyteller</p><small>Selected work　 /　 2026</small></div>
+<div id="runway"></div>
+<div id="caption" aria-live="polite"><span id="num"></span><div><button id="name" onclick="openWork(current)"></button><span class="tag" id="tag"></span></div></div>
+</section>
+<section id="list" hidden><h2>Selected <em>work</em></h2></section>
+</main>
+<footer><span class="info" id="hint">Scroll or use arrows to browse</span><div class="control"><small id="count"></small><div id="position"></div><button aria-label="Previous project" onclick="move(-1)">←</button><button aria-label="Next project" onclick="move(1)">→</button></div></footer>
+<dialog><button class="close" aria-label="Close" onclick="this.parentNode.close()">×</button><div id="copy"></div></dialog>
+<script>
+const $=q=>document.querySelector(q),dialog=$('dialog')
+const works=[
+['Four-Goat Square Zun','Digital heritage · View case study','Case study'],
+['The Quantified Self','Data storytelling · Explore the study','Data story'],
+['Beyond the Textbook','Learning design · Start a story','Learning experience']]
+function art(i){
+if(!i)return '<img alt="" class="art" src="241.png">'
+let shapes=''
+if(i===1){for(let j=0;j<110;j++){let t=j/110*Math.PI*2;shapes+='<ellipse cx="'+(250+119*Math.cos(t))+'" cy="'+(250+106*Math.sin(t))+'" rx="'+(88+28*Math.cos(3*t))+'" ry="75" transform="rotate('+(t*180/Math.PI)+' '+(250+119*Math.cos(t))+' '+(250+106*Math.sin(t))+')" stroke="hsl(228 79% '+(36+14*Math.cos(t))+'%)" stroke-width="2.3" fill="none"/>'}}
+else for(let j=0;j<26;j++){shapes+='<path d="M239 100 Q143 61 48 94 L48 377 Q150 338 239 398Z" transform="rotate('+(j*4.85)+' 239 398)" fill="hsl('+(9+j*.62)+' 88% '+(44+j*1.25)+'%)" stroke="#ad381e" stroke-width="1"/>'}
+return '<svg class="art" viewBox="0 0 500 500" aria-hidden="true"><g transform="rotate('+(i===1?-27:-16)+' 250 250)">'+shapes+'</g></svg>'
+}
+let current=0,indexMode=false
+function modal(label,title,body){$('#copy').innerHTML='<small>'+label+'</small><h2>'+title+'</h2>'+body;dialog.showModal()}
+function showContact(){modal('Dublin, Ireland','Get in touch','<p>Have a role in mind or a question about my work? Email me to start a conversation or request my CV.</p><a class="mail" href="mailto:qianyang.523222@gmail.com">qianyang.523222@gmail.com ↗</a>')}
+function profile(){modal('About / Dublin','Qian Yang','<p>I design digital experiences that help people read complex visual information. My work moves between cultural objects, everyday data and language learning.</p><p>I taught English before studying Digital Arts and Humanities at University College Cork. I still start each project with a question I used to ask when planning lessons. Where might someone get lost?</p><div class="reach"><a href="case.html">Read my design case study ↗</a><a class="mail" href="mailto:qianyang.523222@gmail.com">qianyang.523222@gmail.com ↗</a></div>')}
+function experience(){modal('Education &amp; practice','Experience','<p><b>MA Digital Arts and Humanities</b><br>University College Cork<br>Sep 2025 – Sep 2026<br><span class="award">Degree award expected in February 2027</span></p><p><b>MA English Language Education</b><br>Jiangxi Science and Technology Normal University<br>Sep 2018 – Dec 2021</p><p><b>English Language Educator</b><br>2018–2025<br>I coordinated teaching activities, tracked student progress and worked with families and colleagues to support students.</p><small>Figma　 /　 Canva　 /　 Flourish</small>')}
+function openWork(i){if(i===2){location.href='english.html';return}if(i===1){location.href='days.html';return}if(!i){location.href='case.html';return}modal(works[i][2],works[i][0],'<p>'+works[i][3]+'</p>')}
+works.forEach(([n,t,s],i)=>{
+let a=document.createElement('button');a.className='object';a.innerHTML=art(i);a.setAttribute('aria-label',n+' — '+s);a.onclick=()=>i===current?openWork(i):select(i);$('#runway').append(a)
+let row=document.createElement('button');row.className='row';row.innerHTML='<small>0'+(i+1)+'</small>'+art(i)+'<strong>'+n+'</strong><small>'+s+'</small><span>↗</span>';row.onclick=()=>openWork(i);$('#list').append(row)
+let b=document.createElement('button');b.setAttribute('aria-label','Select '+n);b.onclick=()=>select(i);$('#position').append(b)
+})
+function select(i){current=i;sessionStorage.setItem('qy-work',i);$('#num').textContent='0'+(i+1);$('#name').textContent=works[i][0]+' ↗';$('#tag').textContent=works[i][1];$('#count').textContent='0'+(i+1)+' / 03'
+document.querySelectorAll('.object').forEach((a,k)=>{let d=(k-i+3)%3;a.style.transform='translate3d('+[0,16,39][d]+'vw,'+[0,4,10][d]+'vh,'+[0,-115,-270][d]+'vw) rotate('+[0,5,12][d]+'deg)';a.style.zIndex=3-d;$('#position').children[k].classList.toggle('on',!d)})}
+function move(n){select((current+n+3)%3)}
+function view(v){indexMode=v;$('#list').hidden=!v;$('#gallery').hidden=v;$('.control').hidden=v;$('#hint').textContent=v?'Select a project':'Scroll or use arrows to browse';[...$('#choose').children].forEach((a,i)=>a.setAttribute('aria-pressed',String(i===+v)))}
+let until=0,dist=0,last=0,start
+window.addEventListener('wheel',e=>{if(indexMode||dialog.open||e.ctrlKey)return;let now=performance.now();if(now<until)return;if(now-last>180)dist=0;last=now;dist+=e.deltaY||e.deltaX;if(Math.abs(dist)>28||e.deltaMode){move(Math.sign(dist));dist=0;until=now+850}},{passive:true})
+onkeydown=e=>{if(dialog.open||indexMode)return;if(['ArrowRight','ArrowDown','ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();move(['ArrowDown','ArrowRight'].includes(e.key)?1:-1)}}
+$('#gallery').ontouchstart=e=>start=e.touches[0].clientX
+$('#gallery').ontouchend=e=>{let dx=start-e.changedTouches[0].clientX;if(Math.abs(dx)>40)move(Math.sign(dx))}
+select(Number(sessionStorage.getItem('qy-work'))||0)
+</script></html>

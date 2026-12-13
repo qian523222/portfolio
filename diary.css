@@ -1,0 +1,23 @@
+#diary{display:block;padding-block:7vh;background:#eceef9}
+#diary h2{margin:18px 0}
+#diary .intro{display:flex;justify-content:space-between;align-items:center;gap:4vw}
+#diary .intro p{font-size:15px;max-width:45ch}
+.explore{display:grid;grid-template-columns: minmax(245px, .75fr) 2fr;gap:4vw;margin:4vh 0}
+#calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-top:12px}
+#calendar button{aspect-ratio:1;padding:0;position:relative;font-size:13px;border:0;background:var(--shade);color:var(--ink);border-radius:50%}
+#calendar button[aria-pressed=true]{background:#ad3b1a;color:white}
+#calendar button:hover{outline:2px solid #ad3b1a}
+#calendar span{font:11px monospace;padding:4px 0}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2vw;align-content:center}
+.plots svg{display:block;width:100%;overflow:visible}
+.plots circle{cursor:pointer;transition:r .18s}
+.plots circle:hover{stroke:#ad3b1a;stroke-width:3}
+.plots figcaption{font:clamp(21px,1.9vw,36px) Georgia;letter-spacing:-.04em}
+.plots b{display:block;color:var(--blue);font:italic 24px Georgia;margin:5px 0}
+#selected{border-block:1px solid #b6bedd;padding:20px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#selected strong{font:normal clamp(24px,3vw,50px) Georgia;display:block;letter-spacing:-.045em}
+#selected div:first-child{color:#ad3b1a}
+#diary .note{font-size:14px;max-width:none}
+#diary .tiny{font-size:10px;letter-spacing:.04em}
+@media(max-width:980px){.explore{grid-template-columns:1fr}#calwrap{max-width:360px;width:100%;margin:auto}#diary .intro{display:block}#selected{grid-template-columns:1fr 1fr}}
+@media(max-width:660px){.plots{grid-template-columns:1fr;gap:25px}#selected{position:sticky;bottom:0;background:#eceef9;padding:10px 0;gap:6px;z-index:2}#selected strong{font-size:21px}#selected small{font-size:10px}}

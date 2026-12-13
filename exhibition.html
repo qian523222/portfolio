@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Four-Goat Square Zun — Qian Yang</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:540vh;color:#292b25;background:#f8f6ef;font:15px Arial}main{position:fixed;inset:0;background:radial-gradient(ellipse at 68% 42%,#fffefa,transparent 65%),linear-gradient(#f6f4ee 55%,#e9e5db);overflow:hidden}header,footer{position:absolute;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;z-index:5}header{top:4%}footer{bottom:4%}button{background:none;color:inherit;border:0;padding:9px 0;font:inherit;cursor:pointer}button:hover,button.active{color:#99502b;text-decoration:underline;text-underline-offset:7px}nav{display:flex;gap:3vw;font-size:14px}#brand{font:24px Georgia;letter-spacing:-1px}small,footer{font:11px Arial;letter-spacing:1.6px;text-transform:uppercase}small{color:#885635}article{position:absolute;left:7%;top:48%;transform:translateY(-50%);width:40%;z-index:2}h1{font:normal min(7.7vw,12vh)/.94 Georgia;letter-spacing:-.063em;margin:4vh 0}em{font-weight:400}p{font:18px/1.5 Georgia;max-width:320px;color:#56564e}#stage{position:absolute;left:69%;top:50%;width:min(50vw,78vh);aspect-ratio:1;transform:translate(-50%,-50%)}#whole,#parts{position:absolute;inset:0;width:100%}#whole{filter:drop-shadow(0 18px 13px #48351a20)}#parts{display:flex;flex-direction:column;align-items:center;justify-content:center}#parts button{position:relative;padding:0;line-height:0}#parts img{height:100%}#parts span{position:absolute;top:50%;left:100%;font:italic 16px Georgia;white-space:nowrap}#parts span:before{content:'';display:inline-block;width:3vw;border-top:1px solid #aa9274;vertical-align:middle;margin-right:8px}#track{height:1px;width:42%;background:#c9c4b8}#bar{height:2px;background:#915032}#gallery{position:absolute;inset:16% 0 12%;perspective:1050px;text-align:center}#gallery button{position:absolute;top:46%;left:50%;width:min(32vw,47vh);aspect-ratio: .88;background:#e8e4da url(1154.png) no-repeat;background-size:215%;box-shadow:0 20px 30px #43362214}#gallery span{position:absolute;top:105%;left:0;font:22px Georgia}dialog{border:none;background:#faf9f4;width:min(90%,560px);color:inherit;padding:30px}dialog::backdrop{background:#24221da8}dialog div{height:40vh;background:#eeeae0 url(1154.png) no-repeat;background-size:210%}dialog p{max-width:none}dialog button{float:right}#intro{animation:arrive 1.4s ease-out}@keyframes arrive{from{transform:scale(.62);opacity:.2}}#intro{position:absolute;inset:0}
+@media(min-aspect-ratio:1/1){article:has(br+em) h1{font-size:min(6.7vw,11vh)}article:has(br+em) h1:has(em){max-width:100%}article h1 em{font-size:.87em}}@media(max-aspect-ratio:1/1){#stage{top:60%;left:50%;width:min(78vw,50vh)}article{top:13%;transform:none;width:90%}h1{font-size:9vw;margin:10px 0}p{font-size:15px;margin:6px 0}#brand{font-size:18px}nav{font-size:12px}small,footer{font-size:9px}#parts span{font-size:12px}#parts span:before{width:1vw;margin-right:2px}#gallery button{width:63vw}#track{width:25%}#gallery{top:24%}}
+@media(prefers-reduced-motion:reduce){#intro{animation:none}}
+</style>
+<style>
+body{height:2350vh}#stage{transition:opacity .45s,left .7s,transform .6s}article{transition:opacity .35s;width:39%}article h1{font-size:min(5.5vw,9vh);margin:3vh 0}article.first h1{font-size:min(7vw,11vh)}#parts span{font-size:14px}#parts span:before{width:1.6vw}#parts button:hover{filter:drop-shadow(0 5px 5px #64432655)}.scene{position:absolute;inset:15% 6% 14% 51%;display:flex;flex-direction:column;justify-content:center;transition:opacity .5s;opacity:0}.scene img{width:100%}#portrait{overflow:hidden}#portrait img{transform-origin:27% 50%}#gallery{inset:13% 0 11%;transition:opacity .45s}#plate{width:min(100%,65vh);margin:auto auto 0}#options{margin-bottom:auto}#plate img{display:block} @media(max-aspect-ratio:1/1){#plate{width:min(100%,41vh)}}#gallery button{width:min(36vw,60vh);aspect-ratio:1.3;background:#f3efe6 center /contain no-repeat;top:48%}#gallery span{font-size:19px}#plate{position:relative}canvas{width:100%;height:100%;position:absolute;inset:0}input{width:100%;accent-color:#875738;margin:20px 0}#compare label{display:flex;justify-content:space-between}#options{display:flex;gap:15px;flex-wrap:wrap}#options button{font-size:13px;border-bottom:1px solid #aa9274}dialog div{height:auto;background:none}dialog div button{float:none;display:block;font:22px Georgia}dialog img{width:100%}dialog h2{font:32px Georgia}#line{display:flex;justify-content:space-between;border-top:1px solid #b0997e;margin-top:30px;max-width:380px}#line button:before{content:'·';display:block;font-size:36px;height:20px;margin-top:-30px}#line button{font-size:13px}#count{min-width:70px}#next{text-transform:uppercase;letter-spacing:1px}#stage.center{left:50%}#stage.end{transform:translate(-50%,-50%) scale(.67)}
+@media(max-aspect-ratio:1/1){article{width:88%;top:12%}article h1,article.first h1{font-size:min(9vw,6vh);margin:8px 0}article br{display:none}article p{font-size:14px;max-width:95%}.scene{inset:39% 9% 12%}#stage{top:64%;width:min(75vw,45vh)}#gallery button{width:65vw}#gallery{top:20%}#parts span{font-size:11px}#options{gap:10px}#line{margin-top:19px}#track{width:17%}#portrait img{max-height:100%;object-fit:contain}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body{height:1280vh}
+#cue{display:flex;align-items:center;gap:11px;font-size:12px;letter-spacing:1px}
+#cue:before{content:'↓';font:20px Georgia;color:#865839;animation:nudge 1.7s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(4px)}}
+#track{width:32%;height:2px}#next{border-bottom:1px solid #948269}
+#stage,#portrait img,#whole,#parts{transition:transform .23s ease-out,opacity .22s,left .4s,gap .2s}
+#parts button{cursor:zoom-in}#parts span:after{content:' ＋';color:#905732}
+#gallery button{cursor:zoom-in}#gallery span:after{content:' ＋';color:#905732}
+article p{max-width:350px}article{transition:opacity .22s}
+#stage.focus{clip-path:inset(-2% -2%);width:min(47vw,72vh)}
+#portrait{height:55vh;top:22%;bottom:auto}
+#portrait img{height:100%;object-fit:cover}
+@media(max-width:800px){#track{position:absolute;top:-9px;width:100%}#cue,#next,#count{font-size:10px;letter-spacing:.4px}#cue{gap:4px}#count{min-width:auto}#parts span:before{display:none}#parts span{font-size:10px}#parts span:after{content:'+'}}
+@media(max-aspect-ratio:1/1){#stage.focus{width:min(78vw,45vh)}#portrait{top:41%;height:39vh}#parts{transform:translateX(-4%)}}
+@media(pointer:coarse){#cue:before{content:'↑'}}
+</style>
+<link rel="stylesheet" href="study.css"><main><header><button id="brand" onclick="go(0)">Qian Yang</button><nav><a style="color:inherit;text-decoration:none;align-self:center" href="case.html">Case study</a><button onclick="indexView()">Chapters</button><button onclick="go(13)">Gallery</button><button onclick="about()">About</button></nav></header>
+<article></article>
+<section id="stage"><div id="intro"><img id="whole" src="241.png" alt="Four-Goat Square Zun"><div id="parts"></div></div></section>
+<section id="history" class="scene">
+<svg viewBox="0 0 600 600" role="img" aria-label="From a late Shang ritual vessel to its discovery in Hunan and its museum collection">
+<g class="early">
+<circle cx="300" cy="298" r="248" fill="#eee7d9"/>
+<image href="241.png" x="48" y="46" width="504" height="504" style="filter:sepia(.52)"/>
+<text class="cap" x="300" y="581" text-anchor="middle">RITUAL WINE VESSEL　 /　 BRONZE</text></g>
+<g class="found">
+<text class="year" x="29" y="118">1938</text>
+<circle cx="286" cy="254" r="205" fill="#d3d0b6" opacity=".18"/>
+<circle cx="286" cy="254" r="164" fill="none" stroke="#c3baa3" stroke-dasharray="2 6"/>
+<circle cx="286" cy="254" r="116" fill="none" stroke="#c3baa3"/>
+<path d="M286 78V310M72 254H500" stroke="#c3baa3" stroke-width="1"/>
+<text x="231" y="366" style="font:30px Georgia;letter-spacing:6px;fill:#746e55">HUNAN</text>
+<circle cx="286" cy="254" r="26" fill="#b1672820"/><circle cx="286" cy="254" r="7" class="pin"/>
+<path d="M286 254L358 184H543" class="lead"/>
+<text x="369" y="168">Huangcai, Ningxiang</text>
+<text class="cap" x="300" y="567" text-anchor="middle">CHINA　 /　 HUNAN　 /　 NINGXIANG　 /　 HUANGCAI</text></g>
+<g class="museum">
+<image href="241.png" x="58" y="51" width="462" height="462"/>
+<path class="lead" d="M520 58h18m-9 0v442m-9 0h18"/>
+<text transform="translate(556 318) rotate(-90)">58.3 cm</text>
+<text class="cap" x="300" y="550" text-anchor="middle">NATIONAL MUSEUM OF CHINA</text>
+<text x="300" y="581" text-anchor="middle">Beijing</text></g>
+</svg></section>
+<section class="scene" id="portrait">
+<svg viewBox="0 0 600 600" role="img" aria-label="Goat heads at the corners, isolated head in profile, features and relief">
+<defs>
+<clipPath id="profile"><path d="M0 0H320V73L348 129Q330 190 265 243L258 278H0Z"/></clipPath>
+<clipPath id="wall"><path d="M0 0H450V480H0Z"/></clipPath>
+</defs>
+<g class="figure"><image href="241.png" x="24" y="24" width="552" height="552"/></g>
+<g class="spots"><circle cx="101" cy="264" r="59"/><circle cx="301" cy="301" r="85"/><circle cx="504" cy="264" r="59"/>
+<path class="lead" d="M304 389V447L231 499H110"/>
+<rect x="49" y="451" width="91" height="91" transform="rotate(45 94 496)"/>
+<path d="M94 432L158 496 94 560 30 496Z" fill="none" stroke="#93633e" stroke-width="2"/>
+<circle class="pin" cx="30" cy="496" r="6"/><circle class="pin" cx="94" cy="560" r="6"/><circle class="pin" cx="158" cy="496" r="6"/><circle cx="94" cy="432" r="6" fill="#995b34"/>
+<text x="94" y="503" text-anchor="middle" class="cap">PLAN</text><text x="94" y="413" text-anchor="middle">Far side</text></g>
+<g class="isolate"><g style="opacity:1" transform="translate(0 100)" clip-path="url(#profile)"><image href="1154.png" y="-400" width="896" height="900"/></g></g>
+<g class="anatomy">
+<path class="lead" d="M337 198L390 101H500M245 190L196 131H72M269 264L178 244H65M235 309L174 419H46"/>
+<circle class="pin" cx="337" cy="198" r="4"/><circle class="pin" cx="245" cy="190" r="4"/><circle class="pin" cx="269" cy="264" r="4"/><circle class="pin" cx="235" cy="309" r="4"/>
+<text x="401" y="89">Horn</text><text x="72" y="118">Ear</text><text x="65" y="232">Eye</text><text x="46" y="450">Facial motifs</text></g>
+<g class="relief"><svg x="65" y="47" width="450" height="480" viewBox="0 0 450 480" overflow="hidden"><image href="1154.png" y="-400" width="896" height="900"/></svg>
+<path class="lead" d="M233 239L144 355H39M428 392L463 537H565"/>
+<circle class="pin" cx="233" cy="239" r="5"/><circle class="pin" cx="428" cy="392" r="5"/>
+<text x="39" y="386">Sculpture</text><text x="466" y="566">Relief</text></g>
+</svg></section>
+<section id="gallery" aria-labelledby="galleryTitle"><div class="galleryHeading"><small>Chapter 05</small><h1 id="galleryTitle">The Motif <em>Gallery</em></h1></div><div class="galleryHint">Select a motif to look closer</div></section>
+<section class="scene" id="compare"><div id="plate"></div><input type="range" aria-label="Compare photograph with visual study" value="50"><label><small>Original</small><small id="viewName"></small></label><div id="options"></div></section>
+<footer><span id="cue"></span><div id="track"><div id="bar"></div></div><div id="count"></div><button id="next"></button></footer>
+<dialog><button onclick="modal.close()">Close ×</button><h2></h2><div></div><p></p></dialog></main>
+<script>
+const $=s=>document.querySelector(s),cl=x=>Math.min(1,Math.max(0,x)),parts=$('#parts'),gallery=$('#gallery'),modal=$('dialog'),article=$('article'),stage=$('#stage'),reduce=matchMedia('(prefers-reduced-motion:reduce)').matches
+const chapters=['The Arrival','The Origin','Spatial Decomposition','Spatial Decomposition','The Four Goats','The Motif Gallery','Beneath the Surface','The Reunion'],stops=[0,2,4,7,10,13,18,21],targets=[0,2.2,4.3,8.35,10.4,13,18.3,21.1]
+const names=['Mouth','Neck','Body','Foot'],notes=['The broad square rim flares out beyond the narrow neck.','Vertical bands guide the eye from the rim to the shoulder.','Four goat heads project from the corners, breaking the square silhouette.','The flared base echoes the opening at the top.']
+const studies=[[290,'Goat head','Follow the outer curve of the horn. At its centre the spiral turns back towards the face.'],[311,'Leiwen','Look for the small angular spirals between the larger shapes. Their close repetition gives the bronze a second, finer rhythm.'],[338,'Kui dragon','Trace the curling outline beside the vertical ridge. Notice how it changes direction to fit the narrow panel.'],[364,'Banana leaf','Long tapering forms follow the widening neck. Compare their vertical rhythm with the horizontal line of the rim.']]
+function pop(t,d,html=''){modal.querySelector('h2').textContent=t;modal.querySelector('p').textContent=d;modal.querySelector('div').innerHTML=html;modal.showModal()}
+function about(){pop('Qian Yang','MA Digital Arts and Humanities · University College Cork. I designed this exhibition to explore how layered visualisation and spatial decomposition can make the ornament of a bronze vessel easier to read. The four sections are visual layers, not physical joints. The contour sketches are interpretive details added to this web edition. They are not archaeological reconstructions.')}
+modal.onclose=()=>modal.className=''
+function indexView(){pop('Chapters','',chapters.flatMap((n,i)=>i===2?[]:'<button onclick="modal.close();go('+(i===3?4.5:targets[i])+')">0'+(i<3?i+1:i)+'　'+n+'</button>').join(''))}
+names.forEach((n,i)=>{let b=document.createElement('button');b.style.height=[24,14,26,19][i]+'%';b.innerHTML='<img alt="" src="'+[217,223,227,229][i]+'.png"><span>'+n+'</span>';b.onclick=()=>pop(n,notes[i],'<img style="max-height:30vh;object-fit:contain" src="'+[217,223,227,229][i]+'.png">');parts.append(b)})
+studies.forEach(([id,n,d],i)=>{let a=document.createElement('button');a.style.backgroundImage='url('+id+'.png)';a.innerHTML='<span>0'+(i+1)+'　'+n+'</span>';a.onclick=()=>{modal.className='detail';pop(n,d,'<img alt="'+n+'" src="'+id+'.png">')};gallery.append(a);let b=document.createElement('button');b.textContent=n;b.onclick=()=>study(i);$('#options').append(b)})
+const surfaces=[[227,'Relief','Compare the projecting head with the shallow curves on the bronze wall.'],...studies]
+const sketches=[
+[498,227,null,[48,31,76,108]],
+[352,171,['M162 57 C149 19 109 1 77 13 C54 21 41 45 42 79 C42 111 53 130 81 126 C105 123 119 100 127 72 Q116 95 94 98 Q78 96 77 76 C77 42 111 34 145 65 Z','M48 44 Q52 55 78 61 M43 72 Q54 81 76 76 M48 103 Q61 109 84 94 M70 126 Q78 118 91 98'],null],
+[362,198,null,[89,96,39,42]],
+[363,219,['M90 128 C76 74 95 42 122 48 C151 52 153 94 139 118 C128 137 97 131 96 110 C94 93 98 76 110 77 C123 78 123 94 117 101','M101 127 C86 112 92 65 108 60 C134 51 149 91 133 114 C124 125 105 122 105 109 Q103 87 111 87','M90 128 Q102 145 103 166 Q107 197 140 194 L154 198 M137 129 Q151 121 152 98'],null],
+[302,253,['M64 249 Q65 111 118 52 Q144 23 183 15','M116 250 Q119 122 153 65 Q174 29 210 14','M147 249 Q151 128 181 77 Q213 29 257 21','M201 249 Q206 140 232 95 Q264 41 298 29'],null]]
+let selected=1
+const range=$('input'),plate=$('#plate')
+function describe(){
+if(!$('#reading'))return
+$('#reading').textContent=surfaces[selected][2]
+article.querySelector('p').textContent=sketches[selected][2]?'Drag to reveal selected contours.':'Drag to focus on the highlighted area.'
+}
+function reveal(){
+const t=+range.value/100,trace=sketches[selected][2]
+plate.querySelector('image').style.opacity=trace?1-cl((t-.52)/.48):1
+plate.querySelectorAll('path').forEach(p=>{p.style.strokeDashoffset=1-cl(t*2);p.style.stroke=t>.71?'#85502f':'#ffe6ad'})
+if(!trace)plate.querySelector('rect').style.opacity=.82*t
+range.setAttribute('aria-valuetext',t===0?'Original':trace?(t===1?'Contour sketch':'Overlay'):'Focus')
+}
+function study(i){
+selected=i;describe()
+let [w,h,paths,lens]=sketches[i], [id,name]=surfaces[i]
+plate.innerHTML='<svg role="img" aria-label="'+name+' detail" viewBox="0 0 '+w+' '+h+'"><image href="'+id+'.png" width="'+w+'" height="'+h+'"/>'+(paths?paths.map(d=>'<path pathLength="1" stroke-dasharray="1" stroke-linecap="round" fill="none" stroke-width="1.25" d="'+d+'"/>').join(''):'<mask id="focus"><rect width="100%" height="100%" fill="white"/><ellipse cx="'+lens[0]+'" cy="'+lens[1]+'" rx="'+lens[2]+'" ry="'+lens[3]+'" fill="black"/></mask><rect width="100%" height="100%" fill="#faf7ef" mask="url(#focus)"/>')+'</svg>'
+$('#viewName').textContent=paths?'Contour sketch':'Focus'
+range.value=paths?50:75;reveal()
+;[...$('#options').children].forEach((b,j)=>b.classList.toggle('active',i===j))
+}
+$('#options').innerHTML=''
+surfaces.forEach(([id,n],i)=>{let b=document.createElement('button');b.textContent=n;b.onclick=()=>study(i);$('#options').append(b)})
+range.oninput=reveal;study(1)
+const lengths=[0,.7,1.75,2.45,4,6.75,10.35,11.6,12.8],points=[...stops,22.5]
+function map(v,a,b){let i=Math.max(0,Math.min(7,a.findLastIndex(t=>t<=v)));return b[i]+cl((v-a[i])/(a[i+1]-a[i]))*(b[i+1]-b[i])}
+let x=0,mode=-1,phase=-1
+function go(v){scrollTo({top:map(v,points,lengths)/12.8*(document.documentElement.scrollHeight-innerHeight),behavior:reduce||Math.abs(x-v)>4?'instant':'smooth'})}
+const origin=['In the late Shang dynasty, a zun held wine for rituals. Here, the broad square rim opens above four sculpted heads.','The vessel was unearthed in 1938 at Huangcai, Ningxiang, in Hunan Province, China.','The National Museum of China in Beijing holds the vessel today. At 58.3 cm tall, it weighs 34.5 kg.']
+const goatTitles=['Four <em>Corners</em>','A Head in <em>Profile</em>','Anatomy of <br><em>the Goat</em>','Sculpture to <em>Relief</em>']
+const goatNotes=['Three heads are visible here. A fourth faces away. The plan below marks all four corners, with the hidden head in bronze.','Follow the left goat. Its muzzle reaches beyond the square outline, while the horn curls back towards the shoulder.','Look inside the curve of the horn for the eye. Smaller spirals repeat along the muzzle.','Follow the neck back to the vessel. The head stands free, but the body appears in shallow relief on the bronze wall.']
+function update(){
+x=map(12.8*scrollY/(document.documentElement.scrollHeight-innerHeight),lengths,points)
+let m=stops.findLastIndex(t=>x>=t-.001);m=Math.max(0,m);let y=x-stops[m],f=m===4?Math.max(0,Math.min(2,Math.floor(y))):m===1?Math.max(0,Math.min(2,Math.floor(y*1.5))):m===7&&y>1?1:0
+if(mode!==m||phase!==f){mode=m;phase=f;article.className=m===0?'first':m===3?'structure':m===6?'surface':''
+let titles=['Four-Goat <br><em>Square Zun</em>','The <em>Origin</em>','The <em>Form</em>','Spatial <br><em>Decomposition</em>','The Four <br><em>Goats</em>','','Beneath the <br><em>Surface</em>',f?'What we see is <em>only the surface.</em>':'The <em>Reunion</em>']
+let copy=['Explore the structure and ornament of a ritual bronze.',origin[f],'Let your eye travel from the square lip to the outward sweep of the foot.','Click any section marked + for details.','A goat stands at each corner. The head projects into space while the body follows the wall of the vessel.','','Drag the divider to separate the fine lines from the colour of the bronze. Select another motif to compare.',f?'Qian Yang · MA Digital Arts and Humanities, University College Cork':'Scroll to bring the four sections back together.']
+if(m===1){titles[m]=['Late <em>Shang</em>','Unearthed <br><em>in 1938</em>','In the <em>Museum</em>'][f];$('#history').dataset.step=f}
+if(m===4){titles[m]=goatTitles[f];copy[m]=goatNotes[f];$('#portrait').dataset.step=f}
+article.innerHTML='<small>0'+(m<3?m+1:m)+' / '+(m===0?'Late Shang dynasty':chapters[m])+'</small><h1>'+titles[m]+'</h1><p>'+copy[m]+'</p>'+(m===1?'<div id="line">'+['Late Shang','1938','Today'].map((n,i)=>'<button class="'+(i===f?'active':'')+'" onclick="go('+(2.2+i*.67)+')">'+n+'</button>').join('')+'</div>':'')
+if(m===6){article.querySelector('p').textContent='Drag to compare bronze and linework.';article.insertAdjacentHTML('beforeend','<p id="reading"></p>');describe()}
+if(m===4)article.innerHTML+='<div id="steps">'+['Corners','Profile','Anatomy'].map((n,i)=>'<button class="'+(i===f?'active':'')+'" onclick="go('+(10.3+i)+')">'+n+'</button>').join('')+'</div>'
+$('#count').textContent='0'+(m<3?m+1:m)+' / 07'}
+let pure=m===2
+article.style.opacity=pure||m===5?0:1;article.inert=m===5||pure
+for(let [el,show] of [[stage,m===0||m===2||m===3||m===7],[$('#history'),m===1],[$('#portrait'),m===4],[gallery,m===5],[$('#compare'),m===6]]){el.style.opacity=show?1:0;el.inert=!show}
+stage.classList.toggle('center',pure||m===3);stage.classList.toggle('exploded',m===3);stage.classList.toggle('end',m===7&&f===1)
+let s=m===3?.12+.88*cl(y/2.4):m===7?1-cl(y/.95):0
+const zoom=m===0?.81+.23*y:m===1?1.38+y*.26:m===2?.86+.14*cl(y/3):1
+stage.classList.toggle('focus',false)
+let shift=m===1?22-26*y:0
+$('#whole').style.transform=reduce?'none':'translateY('+shift+'%) scale('+zoom+')'
+if(!reduce)article.style.transform=(matchMedia('(max-aspect-ratio:1/1)').matches?'':'translateY(-50%) ' )+'translateY('+(m===0?-y*4:0)+'vh)'
+$('#cue').textContent=m===7&&f?'End of exhibition':(matchMedia('(pointer:coarse)').matches?'Swipe up':'Scroll down')+(innerWidth<760?'':(' to '+['approach','explore','continue','separate','follow the goat','browse','continue','reassemble'][m]))
+$('#whole').style.opacity=1-cl(s*4);parts.style.opacity=cl(s*4);parts.inert=m!==3||s<.1;parts.style.gap=s*4+'%'
+if(m===4&&!reduce){let k=y-f;$('#portrait svg').style.transform='scale('+(1+.055*k)+')'}
+let j=3*cl((x-13)/4.5)
+gallery.querySelectorAll('button').forEach((a,i)=>{let k=i-j;a.style.transform='translate(-50%,-50%) translateX('+k*132+'%) translateZ('+(-Math.abs(k)*390)+'px) rotateY('+(-Math.max(-1,Math.min(1,k))*31)+'deg)';a.style.opacity=cl(2.2-Math.abs(k));a.querySelector('span').style.opacity=cl(1-Math.abs(k)*1.8);a.style.zIndex=Math.round(10-Math.abs(k)*3)})
+$('#bar').style.width=map(x,points,lengths)/12.8*100+'%'
+let next=targets[m+1]||0,txt=chapters[m+1]||'Back to start'
+if(m===1&&f===2){next=4.5;txt='Structure'};if(m===2){next=8.6;txt='Separate'};if(m===1&&f<2){next=2.2+(f+1)*.66667;txt=['1938','Today'][f]}
+if(m===4&&f<2){next=10.3+(f+1);txt=['Profile','Anatomy','Relief'][f]}
+if(m===5&&j<2.98){next=13+1.5*Math.min(3,Math.floor(j+.06)+1);txt='Next motif'}
+if(m===7&&!f){next=22.5;txt='Reassemble'}
+$('#next').textContent=(innerWidth<760&&next?'Next':txt)+(next?'  →':'  ↺');$('#next').onclick=()=>go(next)
+}
+onscroll=onresize=update;update()
+</script></html>
